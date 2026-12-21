@@ -1,8 +1,8 @@
 class Borea < Formula
   desc "Unified local-first DevSecOps scanner across 27 Borea engines, 395 rules, live MCP probe, and compliance evidence"
   homepage "https://borean.dev/devsecops/"
-  url "https://github.com/borean-dev/borea/archive/refs/tags/v2.3.0.tar.gz"
-  sha256 "86b82693aa4ee789da134418de2e8ce5eaeede31709264c88a5bc855bd2e31b2"
+  url "https://github.com/borean-dev/borea/archive/refs/tags/v2.4.0.tar.gz"
+  sha256 "54490407a22d90c3cffca55bd856d6b5416f68dcf971408b8810b2951ab221a2"
   license "MIT"
 
   def install
